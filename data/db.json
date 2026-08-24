@@ -1,0 +1,2074 @@
+{
+  "users": [
+    {
+      "_id": "usr_admin_001",
+      "name": "Platform Administrator",
+      "email": "admin@stockinvest.com",
+      "password": "$2b$10$FmV750kX7wAJaQ3OY7RqA.yt0StIPjzg2xh1A6WM537Zg3MqLlGAO",
+      "role": "admin",
+      "balance": 59385,
+      "isBlocked": false,
+      "createdAt": "2026-08-22T18:13:44.038Z",
+      "updatedAt": "2026-08-24T07:29:46.223Z"
+    },
+    {
+      "_id": "usr_demo_001",
+      "name": "Rahul Sharma (Demo Trader)",
+      "email": "trader@stockinvest.com",
+      "password": "$2b$10$yhgfhDYsi2BocFHdBQYg5esSY/T.c5T5550kZntgOZmEmOznlrGTW",
+      "role": "user",
+      "balance": 250000,
+      "isBlocked": false,
+      "createdAt": "2026-08-22T18:13:44.038Z",
+      "updatedAt": "2026-08-22T18:56:19.503Z"
+    },
+    {
+      "name": "Ram Das",
+      "email": "ram@gmail.com",
+      "password": "$2b$10$.jcT7W0kOvWPz35lqc9YNe7apZ3HxHVi0rG.O5Lv0/g4sM8pFsvKi",
+      "role": "user",
+      "balance": 100000,
+      "isBlocked": false,
+      "_id": "usr_56ng164cmt6x3o6r",
+      "createdAt": "2026-08-24T07:31:33.555Z",
+      "updatedAt": "2026-08-24T07:31:47.998Z"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd.",
+      "description": "A global leader in IT services, consulting & business solutions with vast global delivery capabilities.",
+      "sector": "Information Technology",
+      "price": 3600,
+      "change": 100,
+      "changePercent": 2.86,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 3560,
+      "dayLow": 3440,
+      "volume": "2.4M",
+      "marketCap": "₹12.8L Cr",
+      "_id": "stk_tcs_1",
+      "viewsCount": 79,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-24T07:28:53.934Z"
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "description": "Next-generation digital services and consulting leader driving enterprise cloud transformation.",
+      "sector": "Information Technology",
+      "price": 1720,
+      "change": 30.75,
+      "changePercent": 1.82,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 1735,
+      "dayLow": 1690,
+      "volume": "4.1M",
+      "marketCap": "₹7.1L Cr",
+      "_id": "stk_infy_2",
+      "viewsCount": 35,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd.",
+      "description": "Conglomerate spanning energy, petrochemicals, telecommunications (Jio), and retail.",
+      "sector": "Energy & Retail",
+      "price": 2850,
+      "change": -36,
+      "changePercent": -1.25,
+      "direction": "down",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 2895,
+      "dayLow": 2835,
+      "volume": "6.8M",
+      "marketCap": "₹19.3L Cr",
+      "_id": "stk_reliance_3",
+      "viewsCount": 46,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Limited",
+      "description": "India’s premier private sector bank offering banking, loans, credit cards and wealth solutions.",
+      "sector": "Banking & Finance",
+      "price": 1645.2,
+      "change": 14.8,
+      "changePercent": 0.91,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 1660,
+      "dayLow": 1630,
+      "volume": "5.2M",
+      "marketCap": "₹12.5L Cr",
+      "_id": "stk_hdfcbank_4",
+      "viewsCount": 74,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Limited",
+      "description": "Leading multinational banking and financial services company with diversified retail franchise.",
+      "sector": "Banking & Finance",
+      "price": 1180.5,
+      "change": -8.2,
+      "changePercent": -0.69,
+      "direction": "down",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 1198,
+      "dayLow": 1175,
+      "volume": "3.9M",
+      "marketCap": "₹8.3L Cr",
+      "_id": "stk_icicibank_5",
+      "viewsCount": 58,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Limited",
+      "description": "Diversified conglomerate spanning FMCG, Hotels, Paperboards & Packaging, Agri Business.",
+      "sector": "FMCG",
+      "price": 495,
+      "change": 0,
+      "changePercent": 0,
+      "direction": "neutral",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 498,
+      "dayLow": 492,
+      "volume": "8.4M",
+      "marketCap": "₹6.2L Cr",
+      "_id": "stk_itc_6",
+      "viewsCount": 46,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "description": "Largest public sector bank and financial services statutory body in India.",
+      "sector": "Banking & Finance",
+      "price": 812.3,
+      "change": 18.5,
+      "changePercent": 2.33,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 818,
+      "dayLow": 795,
+      "volume": "11.2M",
+      "marketCap": "₹7.2L Cr",
+      "_id": "stk_sbin_7",
+      "viewsCount": 84,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro Limited",
+      "description": "Leading technology services and consulting company focused on building innovative solutions.",
+      "sector": "Information Technology",
+      "price": 540,
+      "change": -11.16,
+      "changePercent": -2.02,
+      "direction": "down",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 556,
+      "dayLow": 538,
+      "volume": "2.9M",
+      "marketCap": "₹2.8L Cr",
+      "_id": "stk_wipro_8",
+      "viewsCount": 33,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-24T06:45:01.810Z"
+    },
+    {
+      "symbol": "LT",
+      "name": "Larsen & Toubro Ltd.",
+      "description": "Indian multinational conglomerate in EPC projects, manufacturing, defence and engineering.",
+      "sector": "Infrastructure & Engineering",
+      "price": 3620,
+      "change": 45,
+      "changePercent": 1.26,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 3650,
+      "dayLow": 3580,
+      "volume": "1.7M",
+      "marketCap": "₹4.9L Cr",
+      "_id": "stk_lt_9",
+      "viewsCount": 52,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki India Ltd.",
+      "description": "Market leader in passenger vehicles in India, combining Japanese quality with Indian scale.",
+      "sector": "Automobile",
+      "price": 12450,
+      "change": 210,
+      "changePercent": 1.72,
+      "direction": "up",
+      "isVisible": true,
+      "isActive": true,
+      "dayHigh": 12550,
+      "dayLow": 12280,
+      "volume": "450K",
+      "marketCap": "₹3.9L Cr",
+      "_id": "stk_maruti_10",
+      "viewsCount": 71,
+      "createdAt": "2026-07-23T18:13:44.039Z",
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    }
+  ],
+  "charts": [
+    {
+      "_id": "cht_stk_tcs_1_1d",
+      "stockId": "stk_tcs_1",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 3500
+        },
+        {
+          "time": "11:00",
+          "price": 3540
+        },
+        {
+          "time": "13:00",
+          "price": 3570
+        },
+        {
+          "time": "15:30",
+          "price": 3600
+        }
+      ],
+      "updatedAt": "2026-08-24T07:28:53.906Z"
+    },
+    {
+      "_id": "cht_stk_tcs_1_1w",
+      "stockId": "stk_tcs_1",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 3414.89
+        },
+        {
+          "time": "Tue",
+          "price": 3467.69
+        },
+        {
+          "time": "Wed",
+          "price": 3432.49
+        },
+        {
+          "time": "Thu",
+          "price": 3485.3
+        },
+        {
+          "time": "Fri",
+          "price": 3520.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_tcs_1_1m",
+      "stockId": "stk_tcs_1",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 3309.27
+        },
+        {
+          "time": "Week 2",
+          "price": 3379.68
+        },
+        {
+          "time": "Week 3",
+          "price": 3344.48
+        },
+        {
+          "time": "Week 4",
+          "price": 3520.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_tcs_1_3m",
+      "stockId": "stk_tcs_1",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 3168.45
+        },
+        {
+          "time": "Month -2",
+          "price": 3309.27
+        },
+        {
+          "time": "Month -1",
+          "price": 3450.09
+        },
+        {
+          "time": "Current",
+          "price": 3520.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_tcs_1_6m",
+      "stockId": "stk_tcs_1",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 3027.63
+        },
+        {
+          "time": "Month 2",
+          "price": 3133.25
+        },
+        {
+          "time": "Month 3",
+          "price": 3274.07
+        },
+        {
+          "time": "Month 4",
+          "price": 3238.86
+        },
+        {
+          "time": "Month 5",
+          "price": 3414.89
+        },
+        {
+          "time": "Month 6",
+          "price": 3520.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_tcs_1_1y",
+      "stockId": "stk_tcs_1",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 2816.4
+        },
+        {
+          "time": "Q2",
+          "price": 2992.43
+        },
+        {
+          "time": "Q3",
+          "price": 3238.86
+        },
+        {
+          "time": "Q4",
+          "price": 3520.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_1d",
+      "stockId": "stk_infy_2",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 1692.33
+        },
+        {
+          "time": "10:00",
+          "price": 1701.55
+        },
+        {
+          "time": "11:00",
+          "price": 1707.7
+        },
+        {
+          "time": "12:00",
+          "price": 1698.48
+        },
+        {
+          "time": "13:00",
+          "price": 1713.85
+        },
+        {
+          "time": "14:00",
+          "price": 1723.08
+        },
+        {
+          "time": "15:00",
+          "price": 1721.54
+        },
+        {
+          "time": "15:30",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_1w",
+      "stockId": "stk_infy_2",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 1668.4
+        },
+        {
+          "time": "Tue",
+          "price": 1694.2
+        },
+        {
+          "time": "Wed",
+          "price": 1677
+        },
+        {
+          "time": "Thu",
+          "price": 1702.8
+        },
+        {
+          "time": "Fri",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_1m",
+      "stockId": "stk_infy_2",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 1616.8
+        },
+        {
+          "time": "Week 2",
+          "price": 1651.2
+        },
+        {
+          "time": "Week 3",
+          "price": 1634
+        },
+        {
+          "time": "Week 4",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_3m",
+      "stockId": "stk_infy_2",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 1548
+        },
+        {
+          "time": "Month -2",
+          "price": 1616.8
+        },
+        {
+          "time": "Month -1",
+          "price": 1685.6
+        },
+        {
+          "time": "Current",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_6m",
+      "stockId": "stk_infy_2",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 1479.2
+        },
+        {
+          "time": "Month 2",
+          "price": 1530.8
+        },
+        {
+          "time": "Month 3",
+          "price": 1599.6
+        },
+        {
+          "time": "Month 4",
+          "price": 1582.4
+        },
+        {
+          "time": "Month 5",
+          "price": 1668.4
+        },
+        {
+          "time": "Month 6",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_infy_2_1y",
+      "stockId": "stk_infy_2",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 1376
+        },
+        {
+          "time": "Q2",
+          "price": 1462
+        },
+        {
+          "time": "Q3",
+          "price": 1582.4
+        },
+        {
+          "time": "Q4",
+          "price": 1720
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_1d",
+      "stockId": "stk_reliance_3",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 2882.4
+        },
+        {
+          "time": "10:00",
+          "price": 2871.6
+        },
+        {
+          "time": "11:00",
+          "price": 2864.4
+        },
+        {
+          "time": "12:00",
+          "price": 2875.2
+        },
+        {
+          "time": "13:00",
+          "price": 2857.2
+        },
+        {
+          "time": "14:00",
+          "price": 2846.4
+        },
+        {
+          "time": "15:00",
+          "price": 2848.2
+        },
+        {
+          "time": "15:30",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_1w",
+      "stockId": "stk_reliance_3",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 2764.5
+        },
+        {
+          "time": "Tue",
+          "price": 2807.25
+        },
+        {
+          "time": "Wed",
+          "price": 2778.75
+        },
+        {
+          "time": "Thu",
+          "price": 2821.5
+        },
+        {
+          "time": "Fri",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_1m",
+      "stockId": "stk_reliance_3",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 2679
+        },
+        {
+          "time": "Week 2",
+          "price": 2736
+        },
+        {
+          "time": "Week 3",
+          "price": 2707.5
+        },
+        {
+          "time": "Week 4",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_3m",
+      "stockId": "stk_reliance_3",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 2565
+        },
+        {
+          "time": "Month -2",
+          "price": 2679
+        },
+        {
+          "time": "Month -1",
+          "price": 2793
+        },
+        {
+          "time": "Current",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_6m",
+      "stockId": "stk_reliance_3",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 2451
+        },
+        {
+          "time": "Month 2",
+          "price": 2536.5
+        },
+        {
+          "time": "Month 3",
+          "price": 2650.5
+        },
+        {
+          "time": "Month 4",
+          "price": 2622
+        },
+        {
+          "time": "Month 5",
+          "price": 2764.5
+        },
+        {
+          "time": "Month 6",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_reliance_3_1y",
+      "stockId": "stk_reliance_3",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 2280
+        },
+        {
+          "time": "Q2",
+          "price": 2422.5
+        },
+        {
+          "time": "Q3",
+          "price": 2622
+        },
+        {
+          "time": "Q4",
+          "price": 2850
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_1d",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 1631.88
+        },
+        {
+          "time": "10:00",
+          "price": 1636.32
+        },
+        {
+          "time": "11:00",
+          "price": 1639.28
+        },
+        {
+          "time": "12:00",
+          "price": 1634.84
+        },
+        {
+          "time": "13:00",
+          "price": 1642.24
+        },
+        {
+          "time": "14:00",
+          "price": 1646.68
+        },
+        {
+          "time": "15:00",
+          "price": 1645.94
+        },
+        {
+          "time": "15:30",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_1w",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 1595.84
+        },
+        {
+          "time": "Tue",
+          "price": 1620.52
+        },
+        {
+          "time": "Wed",
+          "price": 1604.07
+        },
+        {
+          "time": "Thu",
+          "price": 1628.75
+        },
+        {
+          "time": "Fri",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_1m",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 1546.49
+        },
+        {
+          "time": "Week 2",
+          "price": 1579.39
+        },
+        {
+          "time": "Week 3",
+          "price": 1562.94
+        },
+        {
+          "time": "Week 4",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_3m",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 1480.68
+        },
+        {
+          "time": "Month -2",
+          "price": 1546.49
+        },
+        {
+          "time": "Month -1",
+          "price": 1612.3
+        },
+        {
+          "time": "Current",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_6m",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 1414.87
+        },
+        {
+          "time": "Month 2",
+          "price": 1464.23
+        },
+        {
+          "time": "Month 3",
+          "price": 1530.04
+        },
+        {
+          "time": "Month 4",
+          "price": 1513.58
+        },
+        {
+          "time": "Month 5",
+          "price": 1595.84
+        },
+        {
+          "time": "Month 6",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_hdfcbank_4_1y",
+      "stockId": "stk_hdfcbank_4",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 1316.16
+        },
+        {
+          "time": "Q2",
+          "price": 1398.42
+        },
+        {
+          "time": "Q3",
+          "price": 1513.58
+        },
+        {
+          "time": "Q4",
+          "price": 1645.2
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_1d",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 1187.88
+        },
+        {
+          "time": "10:00",
+          "price": 1185.42
+        },
+        {
+          "time": "11:00",
+          "price": 1183.78
+        },
+        {
+          "time": "12:00",
+          "price": 1186.24
+        },
+        {
+          "time": "13:00",
+          "price": 1182.14
+        },
+        {
+          "time": "14:00",
+          "price": 1179.68
+        },
+        {
+          "time": "15:00",
+          "price": 1180.09
+        },
+        {
+          "time": "15:30",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_1w",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 1145.09
+        },
+        {
+          "time": "Tue",
+          "price": 1162.79
+        },
+        {
+          "time": "Wed",
+          "price": 1150.99
+        },
+        {
+          "time": "Thu",
+          "price": 1168.7
+        },
+        {
+          "time": "Fri",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_1m",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 1109.67
+        },
+        {
+          "time": "Week 2",
+          "price": 1133.28
+        },
+        {
+          "time": "Week 3",
+          "price": 1121.47
+        },
+        {
+          "time": "Week 4",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_3m",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 1062.45
+        },
+        {
+          "time": "Month -2",
+          "price": 1109.67
+        },
+        {
+          "time": "Month -1",
+          "price": 1156.89
+        },
+        {
+          "time": "Current",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_6m",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 1015.23
+        },
+        {
+          "time": "Month 2",
+          "price": 1050.65
+        },
+        {
+          "time": "Month 3",
+          "price": 1097.87
+        },
+        {
+          "time": "Month 4",
+          "price": 1086.06
+        },
+        {
+          "time": "Month 5",
+          "price": 1145.09
+        },
+        {
+          "time": "Month 6",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_icicibank_5_1y",
+      "stockId": "stk_icicibank_5",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 944.4
+        },
+        {
+          "time": "Q2",
+          "price": 1003.43
+        },
+        {
+          "time": "Q3",
+          "price": 1086.06
+        },
+        {
+          "time": "Q4",
+          "price": 1180.5
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_1d",
+      "stockId": "stk_itc_6",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 495
+        },
+        {
+          "time": "10:00",
+          "price": 495
+        },
+        {
+          "time": "11:00",
+          "price": 495
+        },
+        {
+          "time": "12:00",
+          "price": 495
+        },
+        {
+          "time": "13:00",
+          "price": 495
+        },
+        {
+          "time": "14:00",
+          "price": 495
+        },
+        {
+          "time": "15:00",
+          "price": 495
+        },
+        {
+          "time": "15:30",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_1w",
+      "stockId": "stk_itc_6",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 480.15
+        },
+        {
+          "time": "Tue",
+          "price": 487.58
+        },
+        {
+          "time": "Wed",
+          "price": 482.63
+        },
+        {
+          "time": "Thu",
+          "price": 490.05
+        },
+        {
+          "time": "Fri",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_1m",
+      "stockId": "stk_itc_6",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 465.3
+        },
+        {
+          "time": "Week 2",
+          "price": 475.2
+        },
+        {
+          "time": "Week 3",
+          "price": 470.25
+        },
+        {
+          "time": "Week 4",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_3m",
+      "stockId": "stk_itc_6",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 445.5
+        },
+        {
+          "time": "Month -2",
+          "price": 465.3
+        },
+        {
+          "time": "Month -1",
+          "price": 485.1
+        },
+        {
+          "time": "Current",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_6m",
+      "stockId": "stk_itc_6",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 425.7
+        },
+        {
+          "time": "Month 2",
+          "price": 440.55
+        },
+        {
+          "time": "Month 3",
+          "price": 460.35
+        },
+        {
+          "time": "Month 4",
+          "price": 455.4
+        },
+        {
+          "time": "Month 5",
+          "price": 480.15
+        },
+        {
+          "time": "Month 6",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_itc_6_1y",
+      "stockId": "stk_itc_6",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 396
+        },
+        {
+          "time": "Q2",
+          "price": 420.75
+        },
+        {
+          "time": "Q3",
+          "price": 455.4
+        },
+        {
+          "time": "Q4",
+          "price": 495
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_1d",
+      "stockId": "stk_sbin_7",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 795.65
+        },
+        {
+          "time": "10:00",
+          "price": 801.2
+        },
+        {
+          "time": "11:00",
+          "price": 804.9
+        },
+        {
+          "time": "12:00",
+          "price": 799.35
+        },
+        {
+          "time": "13:00",
+          "price": 808.6
+        },
+        {
+          "time": "14:00",
+          "price": 814.15
+        },
+        {
+          "time": "15:00",
+          "price": 813.22
+        },
+        {
+          "time": "15:30",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_1w",
+      "stockId": "stk_sbin_7",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 787.93
+        },
+        {
+          "time": "Tue",
+          "price": 800.12
+        },
+        {
+          "time": "Wed",
+          "price": 791.99
+        },
+        {
+          "time": "Thu",
+          "price": 804.18
+        },
+        {
+          "time": "Fri",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_1m",
+      "stockId": "stk_sbin_7",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 763.56
+        },
+        {
+          "time": "Week 2",
+          "price": 779.81
+        },
+        {
+          "time": "Week 3",
+          "price": 771.69
+        },
+        {
+          "time": "Week 4",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_3m",
+      "stockId": "stk_sbin_7",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 731.07
+        },
+        {
+          "time": "Month -2",
+          "price": 763.56
+        },
+        {
+          "time": "Month -1",
+          "price": 796.05
+        },
+        {
+          "time": "Current",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_6m",
+      "stockId": "stk_sbin_7",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 698.58
+        },
+        {
+          "time": "Month 2",
+          "price": 722.95
+        },
+        {
+          "time": "Month 3",
+          "price": 755.44
+        },
+        {
+          "time": "Month 4",
+          "price": 747.32
+        },
+        {
+          "time": "Month 5",
+          "price": 787.93
+        },
+        {
+          "time": "Month 6",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_sbin_7_1y",
+      "stockId": "stk_sbin_7",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 649.84
+        },
+        {
+          "time": "Q2",
+          "price": 690.46
+        },
+        {
+          "time": "Q3",
+          "price": 747.32
+        },
+        {
+          "time": "Q4",
+          "price": 812.3
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_1d",
+      "stockId": "stk_wipro_8",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 551.16
+        },
+        {
+          "time": "10:00",
+          "price": 547.44
+        },
+        {
+          "time": "11:00",
+          "price": 544.96
+        },
+        {
+          "time": "12:00",
+          "price": 548.68
+        },
+        {
+          "time": "13:00",
+          "price": 542.48
+        },
+        {
+          "time": "14:00",
+          "price": 538.76
+        },
+        {
+          "time": "15:00",
+          "price": 539.38
+        },
+        {
+          "time": "15:30",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-24T06:45:01.803Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_1w",
+      "stockId": "stk_wipro_8",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 523.8
+        },
+        {
+          "time": "Tue",
+          "price": 531.9
+        },
+        {
+          "time": "Wed",
+          "price": 526.5
+        },
+        {
+          "time": "Thu",
+          "price": 534.6
+        },
+        {
+          "time": "Fri",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_1m",
+      "stockId": "stk_wipro_8",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 507.6
+        },
+        {
+          "time": "Week 2",
+          "price": 518.4
+        },
+        {
+          "time": "Week 3",
+          "price": 513
+        },
+        {
+          "time": "Week 4",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_3m",
+      "stockId": "stk_wipro_8",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 486
+        },
+        {
+          "time": "Month -2",
+          "price": 507.6
+        },
+        {
+          "time": "Month -1",
+          "price": 529.2
+        },
+        {
+          "time": "Current",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_6m",
+      "stockId": "stk_wipro_8",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 464.4
+        },
+        {
+          "time": "Month 2",
+          "price": 480.6
+        },
+        {
+          "time": "Month 3",
+          "price": 502.2
+        },
+        {
+          "time": "Month 4",
+          "price": 496.8
+        },
+        {
+          "time": "Month 5",
+          "price": 523.8
+        },
+        {
+          "time": "Month 6",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_wipro_8_1y",
+      "stockId": "stk_wipro_8",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 432
+        },
+        {
+          "time": "Q2",
+          "price": 459
+        },
+        {
+          "time": "Q3",
+          "price": 496.8
+        },
+        {
+          "time": "Q4",
+          "price": 540
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_1d",
+      "stockId": "stk_lt_9",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 3579.5
+        },
+        {
+          "time": "10:00",
+          "price": 3593
+        },
+        {
+          "time": "11:00",
+          "price": 3602
+        },
+        {
+          "time": "12:00",
+          "price": 3588.5
+        },
+        {
+          "time": "13:00",
+          "price": 3611
+        },
+        {
+          "time": "14:00",
+          "price": 3624.5
+        },
+        {
+          "time": "15:00",
+          "price": 3622.25
+        },
+        {
+          "time": "15:30",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_1w",
+      "stockId": "stk_lt_9",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 3511.4
+        },
+        {
+          "time": "Tue",
+          "price": 3565.7
+        },
+        {
+          "time": "Wed",
+          "price": 3529.5
+        },
+        {
+          "time": "Thu",
+          "price": 3583.8
+        },
+        {
+          "time": "Fri",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_1m",
+      "stockId": "stk_lt_9",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 3402.8
+        },
+        {
+          "time": "Week 2",
+          "price": 3475.2
+        },
+        {
+          "time": "Week 3",
+          "price": 3439
+        },
+        {
+          "time": "Week 4",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_3m",
+      "stockId": "stk_lt_9",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 3258
+        },
+        {
+          "time": "Month -2",
+          "price": 3402.8
+        },
+        {
+          "time": "Month -1",
+          "price": 3547.6
+        },
+        {
+          "time": "Current",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_6m",
+      "stockId": "stk_lt_9",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 3113.2
+        },
+        {
+          "time": "Month 2",
+          "price": 3221.8
+        },
+        {
+          "time": "Month 3",
+          "price": 3366.6
+        },
+        {
+          "time": "Month 4",
+          "price": 3330.4
+        },
+        {
+          "time": "Month 5",
+          "price": 3511.4
+        },
+        {
+          "time": "Month 6",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_lt_9_1y",
+      "stockId": "stk_lt_9",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 2896
+        },
+        {
+          "time": "Q2",
+          "price": 3077
+        },
+        {
+          "time": "Q3",
+          "price": 3330.4
+        },
+        {
+          "time": "Q4",
+          "price": 3620
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_1d",
+      "stockId": "stk_maruti_10",
+      "timeframe": "1D",
+      "points": [
+        {
+          "time": "09:15",
+          "price": 12261
+        },
+        {
+          "time": "10:00",
+          "price": 12324
+        },
+        {
+          "time": "11:00",
+          "price": 12366
+        },
+        {
+          "time": "12:00",
+          "price": 12303
+        },
+        {
+          "time": "13:00",
+          "price": 12408
+        },
+        {
+          "time": "14:00",
+          "price": 12471
+        },
+        {
+          "time": "15:00",
+          "price": 12460.5
+        },
+        {
+          "time": "15:30",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_1w",
+      "stockId": "stk_maruti_10",
+      "timeframe": "1W",
+      "points": [
+        {
+          "time": "Mon",
+          "price": 12076.5
+        },
+        {
+          "time": "Tue",
+          "price": 12263.25
+        },
+        {
+          "time": "Wed",
+          "price": 12138.75
+        },
+        {
+          "time": "Thu",
+          "price": 12325.5
+        },
+        {
+          "time": "Fri",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_1m",
+      "stockId": "stk_maruti_10",
+      "timeframe": "1M",
+      "points": [
+        {
+          "time": "Week 1",
+          "price": 11703
+        },
+        {
+          "time": "Week 2",
+          "price": 11952
+        },
+        {
+          "time": "Week 3",
+          "price": 11827.5
+        },
+        {
+          "time": "Week 4",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_3m",
+      "stockId": "stk_maruti_10",
+      "timeframe": "3M",
+      "points": [
+        {
+          "time": "Month -3",
+          "price": 11205
+        },
+        {
+          "time": "Month -2",
+          "price": 11703
+        },
+        {
+          "time": "Month -1",
+          "price": 12201
+        },
+        {
+          "time": "Current",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_6m",
+      "stockId": "stk_maruti_10",
+      "timeframe": "6M",
+      "points": [
+        {
+          "time": "Month 1",
+          "price": 10707
+        },
+        {
+          "time": "Month 2",
+          "price": 11080.5
+        },
+        {
+          "time": "Month 3",
+          "price": 11578.5
+        },
+        {
+          "time": "Month 4",
+          "price": 11454
+        },
+        {
+          "time": "Month 5",
+          "price": 12076.5
+        },
+        {
+          "time": "Month 6",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    },
+    {
+      "_id": "cht_stk_maruti_10_1y",
+      "stockId": "stk_maruti_10",
+      "timeframe": "1Y",
+      "points": [
+        {
+          "time": "Q1",
+          "price": 9960
+        },
+        {
+          "time": "Q2",
+          "price": 10582.5
+        },
+        {
+          "time": "Q3",
+          "price": 11454
+        },
+        {
+          "time": "Q4",
+          "price": 12450
+        }
+      ],
+      "updatedAt": "2026-08-22T18:13:44.039Z"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "ord_demo_001",
+      "userId": "usr_demo_001",
+      "stockId": "stk_tcs_1",
+      "stockSymbol": "TCS",
+      "stockName": "Tata Consultancy Services Ltd.",
+      "type": "BUY",
+      "quantity": 10,
+      "price": 3400,
+      "total": 34000,
+      "status": "COMPLETED",
+      "createdAt": "2026-08-17T18:13:44.040Z"
+    },
+    {
+      "_id": "ord_demo_002",
+      "userId": "usr_demo_001",
+      "stockId": "stk_infy_2",
+      "stockSymbol": "INFY",
+      "stockName": "Infosys Limited",
+      "type": "BUY",
+      "quantity": 15,
+      "price": 1680,
+      "total": 25200,
+      "status": "COMPLETED",
+      "createdAt": "2026-08-20T18:13:44.040Z"
+    },
+    {
+      "userId": "usr_admin_001",
+      "stockId": "stk_sbin_7",
+      "stockSymbol": "SBIN",
+      "stockName": "State Bank of India",
+      "type": "BUY",
+      "quantity": 1,
+      "price": 812.3,
+      "total": 812.3,
+      "status": "COMPLETED",
+      "_id": "ord_q7m9veo7mt4pbto2",
+      "createdAt": "2026-08-22T18:18:24.626Z"
+    },
+    {
+      "userId": "usr_admin_001",
+      "stockId": "stk_sbin_7",
+      "stockSymbol": "SBIN",
+      "stockName": "State Bank of India",
+      "type": "SELL",
+      "quantity": 1,
+      "price": 812.3,
+      "total": 812.3,
+      "status": "COMPLETED",
+      "_id": "ord_3rlzpot4mt4pdcia",
+      "createdAt": "2026-08-22T18:19:35.698Z"
+    },
+    {
+      "userId": "usr_demo_001",
+      "stockId": "stk_tcs_1",
+      "stockSymbol": "TCS",
+      "stockName": "Tata Consultancy Services Ltd.",
+      "type": "BUY",
+      "quantity": 2,
+      "price": 3525.5,
+      "total": 7051,
+      "status": "COMPLETED",
+      "_id": "ord_elyezzosmt4qokuv",
+      "createdAt": "2026-08-22T18:56:19.351Z"
+    },
+    {
+      "userId": "usr_demo_001",
+      "stockId": "stk_tcs_1",
+      "stockSymbol": "TCS",
+      "stockName": "Tata Consultancy Services Ltd.",
+      "type": "SELL",
+      "quantity": 1,
+      "price": 3525.5,
+      "total": 3525.5,
+      "status": "COMPLETED",
+      "_id": "ord_npnqhl3qmt4qokvn",
+      "createdAt": "2026-08-22T18:56:19.379Z"
+    },
+    {
+      "userId": "usr_admin_001",
+      "stockId": "stk_sbin_7",
+      "stockSymbol": "SBIN",
+      "stockName": "State Bank of India",
+      "type": "BUY",
+      "quantity": 50,
+      "price": 812.3,
+      "total": 40615,
+      "status": "COMPLETED",
+      "_id": "ord_c099l6b6mt6x1ddf",
+      "createdAt": "2026-08-24T07:29:46.227Z"
+    }
+  ],
+  "holdings": [
+    {
+      "_id": "hld_demo_001",
+      "userId": "usr_demo_001",
+      "stockId": "stk_tcs_1",
+      "quantity": 11,
+      "averageBuyPrice": 3420.9166666666665,
+      "totalInvested": 37630.08333333333,
+      "updatedAt": "2026-08-22T18:56:19.378Z"
+    },
+    {
+      "_id": "hld_demo_002",
+      "userId": "usr_demo_001",
+      "stockId": "stk_infy_2",
+      "quantity": 15,
+      "averageBuyPrice": 1680,
+      "totalInvested": 25200,
+      "updatedAt": "2026-08-22T18:13:44.040Z"
+    },
+    {
+      "_id": "hld_t49nmg48mt4pbto2",
+      "userId": "usr_admin_001",
+      "stockId": "stk_sbin_7",
+      "quantity": 50,
+      "averageBuyPrice": 812.3,
+      "totalInvested": 40615,
+      "updatedAt": "2026-08-24T07:29:46.224Z"
+    }
+  ],
+  "settings": {
+    "marketNotice": "Simulated Market: All prices, charts, and orders are controlled in real-time by the Admin panel.",
+    "platformNoticeActive": true,
+    "simulationDisclaimer": "StockInvest is a simulation platform for educational purposes. No real money or stock brokerage involved.",
+    "maintenanceMode": false,
+    "platformNotice": "Live Educational Market Simulation Testing in Progress"
+  }
+}

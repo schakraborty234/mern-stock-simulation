@@ -1,0 +1,6 @@
+{
+  "name": "Stock Investment Platform & Admin Simulation",
+  "description": "Full-stack MERN stock market investment simulation platform with real-time portfolio management and complete admin-controlled stock prices and custom charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
